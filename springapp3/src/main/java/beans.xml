@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+    
+    <bean id="lp1" class="com.spring.springapp3.Laptop">
+    <property name ="model" value="vivo"></property>
+    <property name ="brand" value="9R"></property>
+    <property name ="color" value="red"></property>
+    <property name ="price" value="600000"></property>
+    </bean>
+
+</beans>
